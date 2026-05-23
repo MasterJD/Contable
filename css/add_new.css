@@ -1,0 +1,102 @@
+.form_elements{
+    margin-top: 60px;
+    text-align: center;
+}
+
+.form_elements .fields{
+
+    font-size: 30px;
+    height: 40px;
+}
+
+.form_elements .f2{
+
+    margin-top: 15px;
+}
+.desc{
+    width: 670px;
+}
+.tipo{
+    font-size: 30px;
+}
+.tipo2{
+    font-size: 30px;
+}
+.d_h{
+    font-size: 30px;
+}
+.d_h2{
+    font-size: 30px;
+}
+.form_elements .tot{
+    font-size: 30px;
+    width: 420px;
+}
+.form_elements .num{
+    width: 355px;
+}
+
+/*BUTTON STYLING*/
+.fab {
+   width: 70px;
+   height: 70px;
+   background-color: #1d3557;
+   border-radius: 50%;
+   box-shadow: 0 6px 10px 0 #666;
+   transition: all 0.1s ease-in-out;
+ 
+   font-size: 50px;
+   color: white;
+   text-align: center;
+   line-height: 70px;
+ 
+   position: fixed;
+   right: 50px;
+   bottom: 50px;
+}
+.fab:hover {
+   box-shadow: 0 6px 14px 0 #666;
+   transform: scale(1.05);
+   cursor: pointer;
+}
+
+.eraser{
+
+    right: 50px;
+    position: fixed;
+    bottom: 130px;
+    width: 70px;
+    height: 70px;
+}
+.eraser:hover{
+    transform: scale(1.05);
+    cursor: pointer;  
+}
+
+
+/*________________________________________*/
+
+@media screen and (max-height: 1024px) {
+    .form_elements{
+
+        margin-left: 90px;
+    }
+    .desc{
+        width: 645px;
+    }
+    .form_elements .tot{
+        font-size: 30px;
+        width: 395px;
+    }
+    .fab{
+        width: 60px;
+        height: 60px;
+        line-height: 60px;
+    }
+    .eraser{
+        width: 60px;
+        height: 60px;
+    }
+    
+    
+}
